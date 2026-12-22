@@ -7,11 +7,17 @@
 
 ## Apps
 
-| | | |
-| :-- | :-- | :-- |
-| **ClickDay** | 사진 스팟을 지도에 남기고 공유하는 커뮤니티 (2인 팀) | [App Store](https://apps.apple.com/kr/app/id6790361582) · [Web](https://www.clickday.me) |
-| **Melater** | 정해둔 날, 미래의 나에게 도착하는 일기 | [App Store](https://apps.apple.com/kr/app/id6748441398) |
-| **miniFilm** | 내 손안에 작은 필름 카메라 | [App Store](https://apps.apple.com/kr/app/id6742413203) |
+**ClickDay**  
+사진 스팟을 지도에 남기고 공유하는 커뮤니티 (2인 팀)  
+[App Store](https://apps.apple.com/kr/app/id6790361582) · [Web](https://www.clickday.me)
+
+**Melater**  
+정해둔 날, 미래의 나에게 도착하는 일기  
+[App Store](https://apps.apple.com/kr/app/id6748441398)
+
+**miniFilm**  
+내 손안에 작은 필름 카메라  
+[App Store](https://apps.apple.com/kr/app/id6742413203)
 
 <sub>앱 소스 코드는 비공개입니다.</sub>
 
